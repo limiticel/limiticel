@@ -1,4 +1,4 @@
-# Hi, I'm Richard Silva 👋
+# Hi, I'm Richard Silva 
 
 Backend Developer focused on APIs, financial integrations and distributed systems.
 
@@ -43,11 +43,17 @@ and controlled execution of administrative operations.
 
 [View repository](https://github.com/limiticel/Server-Assistant)
 
-### Flask Chat System
+### Âncora Core
 
-Real-time private messaging application using Flask, Socket.IO and MySQL.
+An experimental AI agent runtime built in Rust, focused on task execution,
+tool integration and modular agent behavior.
 
-[View repository](https://github.com/limiticel/Flask-chat-system)
+- Modular architecture
+- Agent and task management
+- Tool integration
+- Built with Rust for performance and reliability
+
+[View repository](https://github.com/limiticel/Ancora-Core)
 
 ## Currently learning
 
