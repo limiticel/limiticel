@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Richard Silva 👋
 
-<!--
-**limiticel/limiticel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer focused on APIs, financial integrations and distributed systems.
 
-Here are some ideas to get you started:
+I build backend services and automation workflows using Python, Rust,
+PostgreSQL, Redis and Docker. My current work involves credit products,
+third-party integrations, asynchronous processing and internal platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- Backend APIs and service integrations
+- Financial and credit workflows
+- Asynchronous processing and webhooks
+- Database modeling and API security
+- Automation and AI-assisted systems
+
+## Core technologies
+
+**Languages:** Python, Rust, PHP, JavaScript  
+**Backend:** FastAPI, Flask, Axum, Laravel  
+**Data:** PostgreSQL, MySQL, Redis  
+**Infrastructure:** Docker, Nginx, Linux, GitHub Actions  
+**Frontend:** Vue.js
+
+## Featured projects
+
+### Orchestrator Rust
+
+Backend orchestrator built with Rust for managing agents, tasks and
+external tools.
+
+- Rust and Axum
+- PostgreSQL with SQLx
+- Structured error handling
+- Modular architecture
+
+[View repository](https://github.com/limiticel/orchestrator-rust)
+
+### Server Assistant
+
+Server management assistant developed in Rust, focused on automation
+and controlled execution of administrative operations.
+
+[View repository](https://github.com/limiticel/Server-Assistant)
+
+### Flask Chat System
+
+Real-time private messaging application using Flask, Socket.IO and MySQL.
+
+[View repository](https://github.com/limiticel/Flask-chat-system)
+
+## Currently learning
+
+- Advanced Rust and asynchronous programming
+- Distributed systems and messaging
+- Software architecture and observability
+- LLM integration and agent orchestration
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/richard-silva-58438225b/)
