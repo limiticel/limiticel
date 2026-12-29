@@ -25,9 +25,8 @@
 
 ## Open-source projects
 
+- **[Server-Assistant](https://github.com/limiticel/Server-Assistant)** — Self-hosted, ChatGPT-style **AI platform** in **Rust/Axum + Vue 3**: JWT auth, SSE streaming, an OpenAI-compatible gateway and **dynamic function-calling tools** (HTTP / SSH / infra) built from an admin panel. Clean layered architecture.
 - **[orchestrator-rust](https://github.com/limiticel/orchestrator-rust)** — Backend orchestrator for agents, tasks and external tools. Rust + Axum + SQLx, modular, with structured error handling.
-- **[Ancora-Core](https://github.com/limiticel/Ancora-Core)** — Experimental AI-agent runtime in Rust: task execution, tool integration and modular agent behavior.
-- **[Server-Assistant](https://github.com/limiticel/Server-Assistant)** — Server-management assistant in Rust, focused on automation and controlled execution of admin operations.
 
 ---
 
