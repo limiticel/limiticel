@@ -1,8 +1,8 @@
 # Richard Silva — Backend Engineer
 
-> I build **financial APIs, payment systems and identity infrastructure** in **Rust** and **Python** — with clean architecture (DDD, hexagonal) and security designed in from the first commit.
+> Backend engineer specialized in **identity, payments and financial APIs** — **Rust** and **Python**, with clean architecture (DDD, hexagonal) and security designed in from the first commit.
 
-📍 Goiânia, Brazil · 💼 Backend Developer @ Grupo 3RN · 🔗 [LinkedIn](https://www.linkedin.com/in/richard-silva-58438225b/)
+📍 Goiânia, Brazil · 🔗 [LinkedIn](https://www.linkedin.com/in/richard-silva-58438225b/)
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -12,25 +12,18 @@
 
 ---
 
-## 🚀 Flagship projects
+## What I build
 
-### 🔐 [SaintSSO](https://github.com/limiticel/SaintSSO) — OpenID Connect provider (Rust)
-A full identity provider: **Authorization Code + PKCE**, rotating refresh tokens, JWKS, userinfo and logout — plus paid plans unlocked via **PIX payments**. Any OIDC library integrates a new system in minutes.
+- **Identity & auth** — OpenID Connect / OAuth2 providers, Authorization Code + PKCE, rotating refresh tokens, JWKS
+- **Payments & fintech** — payment orchestration, PIX, idempotency, explicit state machines, provider integrations
+- **Security engineering** — Ed25519 request signing, replay protection, tenant isolation with row-level security, least-privilege database roles
+- **Architecture** — hexagonal / DDD, async processing, webhooks, API design
 
-**Highlights:** hexagonal architecture + DDD · security treated as acceptance criteria · RS256 token signing · OIDC client admin panel.
-
-`Rust` · `Axum` · `OpenID Connect` · `PostgreSQL` · `Vue 3`
-
-### 💳 [GatewayRR](https://github.com/limiticel/GatewayRR) — Secure payment orchestration (Rust)
-One secure payment API in front of every provider, with security designed in from the first commit.
-
-**Highlights:** Ed25519-signed requests · replay protection with single-use nonces · tenant isolation via PostgreSQL **row-level security** · idempotent payment creation · explicit payment state machine · `unsafe` forbidden workspace-wide.
-
-`Rust` · `Payments / PIX` · `Security` · `Hexagonal architecture`
+> Most of my production work — a Rust OpenID Connect provider and a secure payment-orchestration service — is closed-source. The projects below are open-source work I can share, with more reference projects on the way.
 
 ---
 
-## 🛠️ More projects
+## Open-source projects
 
 - **[orchestrator-rust](https://github.com/limiticel/orchestrator-rust)** — Backend orchestrator for agents, tasks and external tools. Rust + Axum + SQLx, modular, with structured error handling.
 - **[Ancora-Core](https://github.com/limiticel/Ancora-Core)** — Experimental AI-agent runtime in Rust: task execution, tool integration and modular agent behavior.
